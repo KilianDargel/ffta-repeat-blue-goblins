@@ -1,0 +1,7 @@
+id = "kdargel-sky-blue-goblins"
+api = 2
+name = "Sky Blue Goblins"
+version = "0.1"
+author = "kdargel"
+description = "The repeatable mission \"Rare Blue Goblin\" on Adventurer's Rest from FFTA2: a single goblin with Goblin Punch at your clan's level, so Blue Mages and Hunters who missed the goblins still get their chance. 600 gil, no rewards."
+game = "eur"
