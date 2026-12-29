@@ -8,7 +8,7 @@
    "player_facing": "down_left",
    "judge": "none",
    "music": 39,
-   "objective": "defeat_leader",
+   "objective": "defeat_all",
    "units": {
     "01": {
      "character": 1,

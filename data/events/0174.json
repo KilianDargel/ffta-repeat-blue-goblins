@@ -1,0 +1,97 @@
+{
+ "schema": "ffta-events-1",
+ "event": {
+  "missions": "83 missions",
+  "texts": "mission_lines",
+  "commands": [
+   {
+    "do": "command_51"
+   },
+   {
+    "do": "keep_unit",
+    "place": 0,
+    "unit": 128
+   },
+   {
+    "do": "if_mission_bit_1",
+    "label": "orig"
+   },
+   {
+    "do": "if_no_mission_bit_2",
+    "label": "orig"
+   },
+   {
+    "do": "if_defeat_leader",
+    "label": "orig"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "act",
+    "unit": 128,
+    "action": 5,
+    "value": 0
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 0
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "leave",
+    "how": 8
+   },
+   {
+    "label": "orig"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "turn_to",
+    "unit": 128,
+    "other": 255
+   },
+   {
+    "do": "say",
+    "text": 8,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "act",
+    "unit": 128,
+    "action": 5,
+    "value": 0
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 0
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "leave",
+    "how": 8
+   }
+  ]
+ }
+}
