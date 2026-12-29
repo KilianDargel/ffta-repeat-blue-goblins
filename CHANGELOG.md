@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-29)
+
+- Renamed from "Sky Blue Goblins" (id `blue-goblins`) to "Repeat Blue Goblins" (id `repeat-blue-goblins`).
+
 ## 0.2 (2026-12-29)
 
 - Adventurer's Rest rebuilt from the FFTA2 map itself instead of a rip: the picture, the heights of all 113 cells,

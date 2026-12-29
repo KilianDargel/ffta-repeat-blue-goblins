@@ -1,4 +1,4 @@
-# Sky Blue Goblins
+# Repeat Blue Goblins
 
 A mod for FFTA DE-ReBuild: a repeatable hunt for a single blue goblin, on the map **Adventurer's Rest** ported from
 Final Fantasy Tactics A2.
